@@ -39,3 +39,14 @@ Added inside `<syscheck>` in `/var/ossec/etc/ossec.conf` on the agent:
 SIEM setup, agent deployment, log analysis, alert investigation and file integrity monitoring.
 
 ## Screenshots
+
+### 1. Agents connected
+<img width="1920" height="1080" alt="Wazuh agents active" src="https://github.com/user-attachments/assets/bd2c2f7a-9ca4-43a5-8112-92f4c9b15384" />
+
+### 2. Failed login alert
+<img width="970" height="860" alt="Failed sudo login alert" src="https://github.com/user-attachments/assets/6cd9e452-3180-4ff0-b92d-4e275c14b45e" />
+
+### 3. File Integrity Monitoring results
+<img width="1917" height="840" alt="File created, modified and deleted" src="https://github.com/user-attachments/assets/71ac2f32-83c9-457d-a65d-cc1a34d73826" />
+
+
